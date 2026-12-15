@@ -12,6 +12,6 @@
   "skills": [
     "./skills/electron-egg",
     "./skills/electron",
-    "./skills/upgradeLink"
+    "./skills/electron-upgrade-link"
   ]
 }
